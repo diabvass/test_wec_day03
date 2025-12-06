@@ -1,7 +1,7 @@
 #include <stdio.h>
 int my_print_alpha(void){
-       int i;
-       for(i='a'; i<='z'; i++){
-           printf("%c",i);
-       }
-   }
+       char chr;
+       for (chr = 97; chr <= 122; chr = chr + 1) {
+        printf("%c", chr);
+  }
+}
