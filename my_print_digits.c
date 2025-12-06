@@ -4,6 +4,6 @@
 int my_print_digits(void){
         int i;
         for(i=0; i<=9; i++){
-            write("%d",i);
+            printf("%d",i);
         }
 }

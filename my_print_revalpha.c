@@ -3,6 +3,6 @@
 int my_print_revalpha(void){
        int i;
        for(i='z'; i>='a'; i--){
-           write("%c",i);
+           printf("%c",i);
        }
 }
